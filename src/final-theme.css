@@ -1,0 +1,380 @@
+/* Final light blue-violet gradient theme */
+:root {
+  --navy: #393c9a;
+  --ink: #24263b;
+  --saffron: #5b5fc7;
+  --leaf: #8bc7f7;
+  --paper: #f7f8ff;
+  --sand: #e9ebff;
+  --cream: #ffffff;
+  --muted: #646985;
+  --plum: #7f6fd7;
+  --accent: #8bc7f7;
+  --line: rgba(91, 95, 199, 0.16);
+  --shadow: 0 18px 44px rgba(57, 60, 154, 0.12);
+}
+
+body,
+.site-shell {
+  background: #f7f8ff !important;
+  color: #24263b !important;
+}
+
+.site-shell {
+  background: linear-gradient(135deg, #ffffff 0%, #f7f8ff 42%, #e9ebff 100%) !important;
+}
+
+.site-header {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.97), rgba(247, 248, 255, 0.94)) !important;
+  border-bottom: 1px solid rgba(91, 95, 199, 0.15) !important;
+  box-shadow: 0 12px 32px rgba(57, 60, 154, 0.09) !important;
+  backdrop-filter: blur(16px);
+}
+
+.hero,
+.page-hero,
+.page-hero-with-image {
+  background:
+    linear-gradient(120deg, rgba(247, 248, 255, 0.96) 0%, rgba(233, 235, 255, 0.9) 48%, rgba(139, 199, 247, 0.34) 100%),
+    url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1800&q=85") center/cover !important;
+  border-bottom: 1px solid rgba(91, 95, 199, 0.15) !important;
+}
+
+.hero::before,
+.page-hero-with-image::after {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.5), transparent 42%),
+    repeating-linear-gradient(90deg, rgba(91, 95, 199, 0.08) 0 1px, transparent 1px 120px) !important;
+}
+
+.hero .hero-portrait img {
+  opacity: 0.72;
+}
+
+.site-image-transition,
+.site-image-transition.image-visible,
+.hero-portrait .site-image-transition,
+.page-hero-image .site-image-transition {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+  transition: transform 0.22s ease !important;
+  will-change: auto !important;
+}
+
+.scroll-reveal,
+.scroll-reveal.is-revealed {
+  opacity: 1 !important;
+  transform: none !important;
+  animation-duration: 0.28s !important;
+  transition-duration: 0.28s !important;
+  will-change: auto !important;
+}
+
+.hero-copy p {
+  display: inline-block;
+  color: #000000 !important;
+  font-weight: 900;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(91, 95, 199, 0.16);
+  border-radius: 8px;
+  padding: 14px 18px;
+  box-shadow: 0 14px 34px rgba(57, 60, 154, 0.12);
+}
+
+.brand-mark span,
+.site-footer h2,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.MuiTypography-h1,
+.MuiTypography-h2,
+.MuiTypography-h3,
+.MuiTypography-h4,
+.MuiTypography-h5,
+.feature-card h5,
+.mini-panel h3,
+.award-card h3,
+.team-card h3,
+.contact-side h3,
+.section-title h2,
+.feature-band h2,
+.contact-cta h2,
+.hero-copy h1,
+.page-hero h1,
+.stat-card strong {
+  color: #24263b !important;
+  font-family: "Lora", Georgia, serif !important;
+  letter-spacing: 0 !important;
+}
+
+.hero-copy p,
+.page-hero p,
+.section-title p,
+.feature-band p,
+.contact-cta p,
+p,
+li,
+.about-copy p,
+.feature-card p,
+.mini-panel p,
+.award-card p,
+.contact-side p,
+.donate-card p,
+.stat-card span:not(.stat-sequence),
+.card-author,
+.team-card p,
+.about-credentials span {
+  color: #646985 !important;
+}
+
+.nav-item,
+.header-dropdown-select,
+.language-select,
+.mobile-nav-item,
+.mobile-nav-dropdown,
+.mobile-language-select {
+  color: #24263b !important;
+}
+
+.nav-item:hover,
+.nav-item.active,
+.header-dropdown-select:hover,
+.language-select:hover,
+.eyebrow,
+.section-title span,
+.page-hero span,
+.quote-band cite,
+.site-footer a:hover,
+.design-credit a {
+  color: #5b5fc7 !important;
+}
+
+.nav-item::after,
+.award-card::before {
+  background: linear-gradient(90deg, #5b5fc7, #8bc7f7) !important;
+}
+
+.brand-mark span {
+  color: #393c9a !important;
+  border-color: #8bc7f7 !important;
+}
+
+.stats-section,
+.page-section.soft,
+.newsletter-section,
+.quote-stack blockquote {
+  background: linear-gradient(135deg, #ffffff 0%, #e9ebff 100%) !important;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(190px, 250px)) !important;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.page-section {
+  background: transparent !important;
+}
+
+.stat-card,
+.mini-panel,
+.learning-card,
+.donate-card,
+.about-credentials,
+.team-card,
+.contact-form,
+.contact-side,
+.award-card,
+.link-panel,
+.feature-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfbff 100%) !important;
+  border: 1px solid rgba(91, 95, 199, 0.14) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 18px 44px rgba(57, 60, 154, 0.1) !important;
+}
+
+.stat-card {
+  border-top: 4px solid #8bc7f7 !important;
+  position: relative;
+  min-height: 174px;
+  padding: 28px 26px !important;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat-card::after {
+  border-color: rgba(91, 95, 199, 0.24) !important;
+}
+
+.stat-sequence {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  margin: 0 !important;
+  color: rgba(91, 95, 199, 0.58) !important;
+}
+
+.stat-card strong {
+  margin: 10px 0 8px;
+  font-size: clamp(2.4rem, 4vw, 3.15rem) !important;
+}
+
+.stat-card span:not(.stat-sequence) {
+  margin: 0 !important;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.about-copy p {
+  font-size: clamp(1.18rem, 1.35vw, 1.38rem) !important;
+  line-height: 1.9 !important;
+  margin-bottom: 24px !important;
+}
+
+.about-credentials h3 {
+  font-size: clamp(1.8rem, 2.8vw, 2.35rem) !important;
+}
+
+.about-credentials strong {
+  font-size: clamp(1.12rem, 1.25vw, 1.3rem) !important;
+}
+
+.about-credentials span {
+  font-size: clamp(1.05rem, 1.15vw, 1.2rem) !important;
+}
+
+.MuiButton-contained {
+  background: linear-gradient(135deg, #5b5fc7 0%, #7f6fd7 52%, #8bc7f7 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 16px 34px rgba(91, 95, 199, 0.24) !important;
+}
+
+.MuiButton-contained:hover {
+  background: linear-gradient(135deg, #393c9a 0%, #5b5fc7 58%, #6caee9 100%) !important;
+}
+
+.MuiButton-outlined,
+.language-select,
+.header-dropdown-select {
+  color: #393c9a !important;
+  border-color: rgba(91, 95, 199, 0.34) !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(247, 248, 255, 0.94)) !important;
+}
+
+.book-tabs .MuiChip-root,
+.MuiChip-root {
+  color: #393c9a !important;
+  border-color: rgba(91, 95, 199, 0.24) !important;
+  background: linear-gradient(180deg, #ffffff, #f7f8ff) !important;
+}
+
+.book-tabs .MuiChip-root.selected,
+.article-panel .MuiChip-root {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, #5b5fc7, #8bc7f7) !important;
+  font-weight: 800 !important;
+}
+
+.quote-band,
+.contact-cta,
+.site-footer {
+  background:
+    linear-gradient(135deg, rgba(57, 60, 154, 0.96), rgba(91, 95, 199, 0.92) 58%, rgba(139, 199, 247, 0.82)),
+    url("https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1800&q=85") center/cover !important;
+  border-color: rgba(139, 199, 247, 0.35) !important;
+}
+
+.quote-band blockquote,
+.quote-band cite,
+.contact-cta h2,
+.contact-cta p,
+.site-footer h2,
+.site-footer h3,
+.site-footer p,
+.site-footer a,
+.site-footer .copyright,
+.site-footer .design-credit {
+  color: #ffffff !important;
+}
+
+.site-footer a:hover,
+.site-footer .design-credit a:hover {
+  color: #dc2626 !important;
+}
+
+.gallery-item::after {
+  background: linear-gradient(180deg, transparent 35%, rgba(36, 38, 59, 0.78)) !important;
+}
+
+.gallery-item h3,
+.gallery-item .MuiChip-root {
+  color: #ffffff !important;
+}
+
+.mobile-drawer,
+.language-menu,
+.contact-form .MuiOutlinedInput-root,
+.filters .MuiOutlinedInput-root {
+  background: #ffffff !important;
+  color: #24263b !important;
+}
+
+.language-option,
+.contact-form .MuiInputLabel-root,
+.contact-form .MuiOutlinedInput-input,
+.contact-form textarea {
+  color: #24263b !important;
+}
+
+.contact-form .MuiOutlinedInput-notchedOutline {
+  border-color: rgba(91, 95, 199, 0.22) !important;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    max-width: 100%;
+  }
+
+  .hero,
+  .page-hero,
+  .page-hero-with-image {
+    background:
+      linear-gradient(135deg, rgba(247, 248, 255, 0.96), rgba(233, 235, 255, 0.92) 58%, rgba(139, 199, 247, 0.36)),
+      url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1400&q=85") center/cover !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .stats-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 360px;
+  }
+
+  .hero-portrait:hover,
+  .page-hero-image:hover,
+  .stat-card:hover,
+  .mini-panel:hover,
+  .award-card:hover,
+  .donate-card:hover,
+  .learning-card:hover,
+  .link-panel:hover,
+  .gallery-item:hover .site-image-transition,
+  .feature-card:hover .site-image-transition,
+  .book-grid .feature-card:hover .site-image-transition,
+  .award-card:hover .site-image-transition {
+    transform: none !important;
+    filter: none !important;
+  }
+}

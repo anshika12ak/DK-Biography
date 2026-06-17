@@ -1,0 +1,177 @@
+/* Divya Mathur-style responsive transitions. Imported after App.css. */
+@keyframes divya-page-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 64px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes divya-safe-text-reveal {
+  from {
+    opacity: 0.45;
+    transform: translate3d(0, 26px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.route-content {
+  animation: divya-page-fade-up 0.75s ease-out both;
+}
+
+.scroll-reveal,
+.site-image-transition,
+.hero-portrait .site-image-transition,
+.page-hero-image .site-image-transition {
+  opacity: 0;
+  transform: translate3d(0, 64px, 0) scale(0.96);
+  filter: none;
+  transition:
+    opacity 0.82s ease-out var(--reveal-delay, var(--image-delay, 0ms)),
+    transform 0.82s ease-out var(--reveal-delay, var(--image-delay, 0ms));
+}
+
+.scroll-reveal.is-revealed,
+.site-image-transition.image-visible,
+.hero-portrait .site-image-transition.image-visible,
+.page-hero-image .site-image-transition.image-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+  filter: none;
+}
+
+/* Text stays readable even when an observer is delayed or unavailable. */
+.scroll-reveal {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+.scroll-reveal.is-revealed {
+  animation: divya-safe-text-reveal 0.72s ease-out var(--reveal-delay, 0ms) both;
+}
+
+main h1.scroll-reveal,
+main h2.scroll-reveal,
+main h3.scroll-reveal,
+main h4.scroll-reveal,
+main h5.scroll-reveal,
+main h6.scroll-reveal,
+main p.scroll-reveal,
+main li.scroll-reveal,
+main blockquote.scroll-reveal,
+main label.scroll-reveal,
+main .MuiButton-root.scroll-reveal,
+.site-footer .scroll-reveal {
+  will-change: opacity, transform;
+}
+
+.contact-cta h2 {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-shadow: 0 2px 18px rgba(16, 18, 58, 0.38);
+}
+
+.image-effect-host::after {
+  display: none;
+}
+
+.gallery-item:hover .site-image-transition,
+.feature-card:hover .site-image-transition,
+.book-grid .feature-card:hover .site-image-transition,
+.award-card:hover .site-image-transition {
+  transform: scale(1.045) translateY(-3px);
+  filter: saturate(1.06) contrast(1.03);
+}
+
+.site-image-transition {
+  transform-origin: center center;
+  backface-visibility: hidden;
+}
+
+.image-effect-host {
+  overflow: hidden;
+}
+
+.hero-portrait:hover .site-image-transition,
+.page-hero-image:hover .site-image-transition {
+  transform: scale(1.025);
+  filter: saturate(1.05) contrast(1.02);
+}
+
+.hero-portrait:hover,
+.page-hero-image:hover,
+.stat-card:hover,
+.mini-panel:hover,
+.award-card:hover,
+.donate-card:hover,
+.learning-card:hover,
+.link-panel:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 1024px) {
+  .route-content {
+    animation-duration: 0.68s;
+  }
+
+  .scroll-reveal,
+  .site-image-transition,
+  .hero-portrait .site-image-transition,
+  .page-hero-image .site-image-transition {
+    transform: translate3d(0, 42px, 0);
+    transition-duration: 0.72s;
+  }
+
+  .page-section {
+    padding-top: 62px;
+    padding-bottom: 62px;
+  }
+}
+
+@media (max-width: 767px) {
+  .route-content {
+    animation-duration: 0.58s;
+  }
+
+  .scroll-reveal,
+  .site-image-transition,
+  .hero-portrait .site-image-transition,
+  .page-hero-image .site-image-transition {
+    transform: translate3d(0, 28px, 0);
+    transition-duration: 0.62s;
+  }
+
+  .page-section {
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
+
+  .gallery-item:hover .site-image-transition,
+  .feature-card:hover .site-image-transition,
+  .book-grid .feature-card:hover .site-image-transition,
+  .award-card:hover .site-image-transition,
+  .hero-portrait:hover,
+  .page-hero-image:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-content,
+  .scroll-reveal,
+  .site-image-transition {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
